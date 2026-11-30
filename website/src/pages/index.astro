@@ -102,6 +102,34 @@ Pear   12   0.5</code></pre>
 | Pear  | 12  | 0.5   |</code></pre>
   </section>
 
+  <section class="markdown-import" aria-labelledby="markdown-import-heading">
+    <h2 id="markdown-import-heading">Paste a Markdown table into Google Sheets</h2>
+    <p>Turn a Markdown table from a README, an AI chat or GitHub into a range where each cell sits in its own Sheets cell, without splitting the pipes by hand.</p>
+    <ol>
+      <li>Copy the Markdown table text, including the header row and the separator row.</li>
+      <li>In Google Sheets, click the cell where the table should start.</li>
+      <li>Open the <strong>Table Converter</strong> menu in the menu bar and click <strong>start</strong>.</li>
+      <li>In the sidebar, stay on the <strong>Import</strong> tab and set <strong>Import format</strong> to <strong>Markdown Table</strong>.</li>
+      <li>Paste the table into <strong>Data source</strong>. Set <strong>Import destination</strong> to <strong>Current selection</strong> (click <strong>Show current selection</strong> to confirm the start cell) or to <strong>New sheet</strong>.</li>
+      <li>Click <strong>Import</strong>.</li>
+    </ol>
+    <p>Pasting this:</p>
+    <pre><code>| Name  | Qty  | Price |
+| :---- | ---: | ----: |
+| Apple | 3    | 1.20  |
+| Pear  | 12   | 0.5   |</code></pre>
+    <p>writes three rows and three columns, with the header in the first row. The separator row is not written.</p>
+    <p>What the import accepts:</p>
+    <ul>
+      <li>The second line must be a separator row, with at least three dashes in every cell. Alignment colons such as <code>:---</code>, <code>---:</code> and <code>:---:</code> are allowed and ignored.</li>
+      <li>Leading and trailing pipes are optional. Blank lines are skipped and spaces around each cell are trimmed.</li>
+      <li>Write <code>\|</code> to put a literal pipe inside a cell.</li>
+      <li>Every row needs the same number of columns as the header row, or the import stops with an error and writes nothing.</li>
+      <li>Text is copied as written: Markdown formatting such as <code>**bold**</code>, backticks or links is not converted.</li>
+      <li>With <strong>Current selection</strong>, the table is written from the selected cell and overwrites the cells it covers. Use <strong>New sheet</strong> to leave existing data untouched.</li>
+    </ul>
+  </section>
+
   <section class="screenshots" aria-label="Screenshots">
     <h2>Screenshots</h2>
     <div class="screenshots-scroll" tabindex="0" aria-label="Scroll to see all screenshots">
