@@ -1,11 +1,12 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import InstallLink from '../../components/InstallLink.astro';
 import { siteBasePath } from '../../paths';
+import { marketplaceUrl } from '../../links';
 
 const site = 'https://ysskrishna.github.io/google-sheets-table-converter';
 const pageUrl = `${site}/how-to/google-sheets-to-markdown.html`;
 const screenshotUrl = `${site}/assets/store_screenshots/main.png`;
-const marketplaceUrl = 'https://workspace.google.com/marketplace/app/table_converter/489677791287';
 
 const ldJson = {
   '@context': 'https://schema.org',
@@ -52,7 +53,13 @@ const ldJson = {
           '@type': 'HowToStep',
           position: 4,
           name: 'Copy or export',
-          text: 'Click Copy to put the Markdown table on your clipboard, or Export to download it as a .md file.',
+          text: 'Click Copy to put the Markdown table on your clipboard, or Export to download it as a .md file. A | inside a cell is written as \\|.',
+        },
+        {
+          '@type': 'HowToStep',
+          position: 5,
+          name: 'Paste the table',
+          text: 'Paste the table into your README, GitHub issue, or docs page.',
         },
       ],
     },
@@ -79,7 +86,7 @@ const ldJson = {
   <p>
     Google Sheets has no Markdown export, and copying cells into a README gives you tab-separated text, not a table.
     Typing the pipes and dashes by hand is slow and breaks as soon as a value changes. Table Converter, a free add-on
-    I built, turns the cells you select into a Markdown table you can copy or download.
+    I built, turns the cells you select into a Markdown table, using the values as they look in the sheet.
   </p>
 
   <h2>Steps</h2>
@@ -92,66 +99,14 @@ const ldJson = {
     </li>
     <li>
       Click <strong>Copy</strong> to put the Markdown table on your clipboard, or <strong>Export</strong> to download
-      it as a <code>.md</code> file.
+      it as a <code>.md</code> file. A <code>|</code> inside a cell is written as <code>\|</code> so it does not split
+      the column.
+    </li>
+    <li>
+      Paste the table into your README, GitHub issue, or docs page. To go the other way, see
+      <a href={`${siteBasePath}#markdown-import-heading`}>paste a Markdown table into Google Sheets</a>.
     </li>
   </ol>
 
-  <h2>Example</h2>
-  <p>For a 3 by 3 range with a header row:</p>
-  <pre><code>Name   Qty  Price
-Apple  3    1.20
-Pear   12   0.5</code></pre>
-  <p>The add-on outputs:</p>
-  <pre><code>| Name  | Qty | Price |
-| ----- | --- | ----- |
-| Apple | 3   | 1.20  |
-| Pear  | 12  | 0.5   |</code></pre>
-
-  <h2>Good to know</h2>
-  <ul>
-    <li>
-      Values are exported the way they look in the sheet, so dates, currency, and rounded numbers keep their
-      formatting.
-    </li>
-    <li>Columns are padded with spaces so the table lines up in plain text as well as when rendered.</li>
-    <li>A <code>|</code> inside a cell is written as <code>\|</code>, so it does not split the column.</li>
-    <li>
-      The same Export tab also writes CSV, JSON Array, and HTML Table. To go the other way, see
-      <a href={`${siteBasePath}#markdown-import-heading`}>paste a Markdown table into Google Sheets</a>.
-    </li>
-  </ul>
-
-  <h2>Install Table Converter</h2>
-  <p>
-    <a href={marketplaceUrl} rel="noopener noreferrer">Install Table Converter from the Google Workspace Marketplace</a>.
-    It is free. See the <a href="../">Table Converter home page</a> for all features.
-  </p>
-
-  <figure class="how-to-figure">
-    <img
-      src={`${siteBasePath}assets/store_screenshots/3.png`}
-      alt="Table Converter sidebar showing the Export tab with Show current selection, Export format, Copy, and Export"
-      width="1080"
-      height="1920"
-      loading="lazy"
-    />
-    <figcaption>The Export tab in the Table Converter sidebar.</figcaption>
-  </figure>
+  <InstallLink />
 </BaseLayout>
-
-<style>
-  .how-to-figure {
-    margin: 1.5rem 0;
-    max-width: 22rem;
-  }
-
-  .how-to-figure img {
-    display: block;
-    width: 100%;
-    height: auto;
-  }
-
-  pre {
-    overflow-x: auto;
-  }
-</style>
