@@ -1,0 +1,157 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { siteBasePath } from '../../paths';
+
+const site = 'https://ysskrishna.github.io/google-sheets-table-converter';
+const pageUrl = `${site}/how-to/google-sheets-to-markdown.html`;
+const screenshotUrl = `${site}/assets/store_screenshots/main.png`;
+const marketplaceUrl = 'https://workspace.google.com/marketplace/app/table_converter/489677791287';
+
+const ldJson = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': `${site}/#website`,
+      name: 'Table Converter',
+      url: `${site}/`,
+    },
+    {
+      '@type': 'HowTo',
+      '@id': `${pageUrl}#howto`,
+      name: 'How to convert Google Sheets to a Markdown table',
+      description:
+        'Convert a Google Sheets range to a Markdown table with the Table Converter add-on, then copy it or download it as a .md file, without typing the pipes by hand.',
+      url: pageUrl,
+      inLanguage: 'en',
+      tool: {
+        '@type': 'HowToTool',
+        name: 'Table Converter add-on for Google Sheets',
+        url: marketplaceUrl,
+      },
+      step: [
+        {
+          '@type': 'HowToStep',
+          position: 1,
+          name: 'Select the cells',
+          text: 'Select the range you want to convert. The first row becomes the table header.',
+        },
+        {
+          '@type': 'HowToStep',
+          position: 2,
+          name: 'Open the sidebar',
+          text: 'Open the Table Converter menu in the menu bar and click start.',
+        },
+        {
+          '@type': 'HowToStep',
+          position: 3,
+          name: 'Choose Markdown Table',
+          text: 'In the sidebar, open the Export tab and set Export format to Markdown Table.',
+        },
+        {
+          '@type': 'HowToStep',
+          position: 4,
+          name: 'Copy or export',
+          text: 'Click Copy to put the Markdown table on your clipboard, or Export to download it as a .md file.',
+        },
+      ],
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title="How to convert Google Sheets to a Markdown table"
+  description="Convert a Google Sheets range to a Markdown table in a few clicks, then copy it or download a .md file, without typing pipes and dashes by hand."
+  canonical={pageUrl}
+  navKey="how-to-google-sheets-to-markdown"
+  mainClass="site-main--inner"
+  ogTitle="How to convert Google Sheets to a Markdown table"
+  ogDescription="Turn a Google Sheets range into a Markdown table for a README, GitHub issue, or docs page, without typing the pipes by hand."
+  ogUrl={pageUrl}
+  ogImage={screenshotUrl}
+  twitterCard="summary_large_image"
+  twitterImage={screenshotUrl}
+  ldJson={ldJson}
+>
+  <h1 class="page-title">How to convert Google Sheets to a Markdown table</h1>
+
+  <p>
+    Google Sheets has no Markdown export, and copying cells into a README gives you tab-separated text, not a table.
+    Typing the pipes and dashes by hand is slow and breaks as soon as a value changes. Table Converter, a free add-on
+    I built, turns the cells you select into a Markdown table you can copy or download.
+  </p>
+
+  <h2>Steps</h2>
+  <ol>
+    <li>Select the range you want to convert. The first row becomes the table header.</li>
+    <li>Open the <strong>Table Converter</strong> menu in the menu bar and click <strong>start</strong>.</li>
+    <li>
+      In the sidebar, open the <strong>Export</strong> tab and set <strong>Export format</strong> to
+      <strong>Markdown Table</strong>. Click <strong>Show current selection</strong> to confirm the range.
+    </li>
+    <li>
+      Click <strong>Copy</strong> to put the Markdown table on your clipboard, or <strong>Export</strong> to download
+      it as a <code>.md</code> file.
+    </li>
+  </ol>
+
+  <h2>Example</h2>
+  <p>For a 3 by 3 range with a header row:</p>
+  <pre><code>Name   Qty  Price
+Apple  3    1.20
+Pear   12   0.5</code></pre>
+  <p>The add-on outputs:</p>
+  <pre><code>| Name  | Qty | Price |
+| ----- | --- | ----- |
+| Apple | 3   | 1.20  |
+| Pear  | 12  | 0.5   |</code></pre>
+
+  <h2>Good to know</h2>
+  <ul>
+    <li>
+      Values are exported the way they look in the sheet, so dates, currency, and rounded numbers keep their
+      formatting.
+    </li>
+    <li>Columns are padded with spaces so the table lines up in plain text as well as when rendered.</li>
+    <li>A <code>|</code> inside a cell is written as <code>\|</code>, so it does not split the column.</li>
+    <li>
+      The same Export tab also writes CSV, JSON Array, and HTML Table. To go the other way, see
+      <a href={`${siteBasePath}#markdown-import-heading`}>paste a Markdown table into Google Sheets</a>.
+    </li>
+  </ul>
+
+  <h2>Install Table Converter</h2>
+  <p>
+    <a href={marketplaceUrl} rel="noopener noreferrer">Install Table Converter from the Google Workspace Marketplace</a>.
+    It is free. See the <a href="../">Table Converter home page</a> for all features.
+  </p>
+
+  <figure class="how-to-figure">
+    <img
+      src={`${siteBasePath}assets/store_screenshots/3.png`}
+      alt="Table Converter sidebar showing the Export tab with Show current selection, Export format, Copy, and Export"
+      width="1080"
+      height="1920"
+      loading="lazy"
+    />
+    <figcaption>The Export tab in the Table Converter sidebar.</figcaption>
+  </figure>
+</BaseLayout>
+
+<style>
+  .how-to-figure {
+    margin: 1.5rem 0;
+    max-width: 22rem;
+  }
+
+  .how-to-figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  pre {
+    overflow-x: auto;
+  }
+</style>
