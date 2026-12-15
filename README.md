@@ -1,8 +1,8 @@
-# Table Converter
+# Table Converter - Markdown, CSV, HTML & JSON
 
-[![Add to Google Sheets](https://img.shields.io/badge/-Add%20to%20Google%20Sheets-0F9D58?style=flat-square&logo=googlesheets&logoColor=white)](https://workspace.google.com/marketplace/app/table_converter/489677791287) [![Documentation](https://img.shields.io/badge/Documentation-0969DA?style=flat-square&logo=githubpages&logoColor=white)](https://ysskrishna.github.io/google-sheets-table-converter/) [![Product page](https://img.shields.io/badge/Product%20page-0D9488?style=flat-square)](https://www.ysskrishna.space/products/58-google-sheets-table-converter) [![More Google Workspace add-ons](https://img.shields.io/badge/More%20Google%20Workspace%20add--ons-4285F4?style=flat-square&logo=google&logoColor=white)](https://www.ysskrishna.space/products?category=google-workspace-add-ons) [![Table Converter blog](https://img.shields.io/badge/Table%20Converter%20blog-DB2777?style=flat-square)](https://www.ysskrishna.space/blog/tag/google-sheets-table-converter) [![Author site](https://img.shields.io/badge/author-ysskrishna.space-informational)](https://ysskrishna.space)
+[![Add to Google Sheets](https://img.shields.io/badge/-Add%20to%20Google%20Sheets-0F9D58?style=flat-square&logo=googlesheets&logoColor=white)](https://workspace.google.com/marketplace/app/table_converter_markdown_csv_html_json/489677791287) [![Documentation](https://img.shields.io/badge/Documentation-0969DA?style=flat-square&logo=githubpages&logoColor=white)](https://ysskrishna.github.io/google-sheets-table-converter/) [![Product page](https://img.shields.io/badge/Product%20page-0D9488?style=flat-square)](https://www.ysskrishna.space/products/google-sheets-table-converter) [![More Google Workspace add-ons](https://img.shields.io/badge/More%20Google%20Workspace%20add--ons-4285F4?style=flat-square&logo=google&logoColor=white)](https://www.ysskrishna.space/products?category=google-workspace-add-ons) [![Table Converter blog](https://img.shields.io/badge/Table%20Converter%20blog-DB2777?style=flat-square)](https://www.ysskrishna.space/blog/tag/google-sheets-table-converter) [![Author site](https://img.shields.io/badge/author-ysskrishna.space-informational)](https://ysskrishna.space)
 
-Google Sheets add-on for importing and exporting table data as CSV, HTML, Markdown, and JSON
+Convert Google Sheets™ data to a Markdown table, CSV, HTML table or JSON in one click, and import CSV, JSON, Markdown or HTML into your sheet, even from an AI chat answer.
 
 ## Features
 - **Import table data** - paste CSV, JSON Array, Markdown Table, or HTML Table and write to Sheets.
@@ -60,9 +60,9 @@ TODO(siva): this repository has no LICENSE file yet, so the code is "all rights 
   <a href="https://github.com/ysskrishna">Author's GitHub</a> •
   <a href="https://linkedin.com/in/ysskrishna">Author's LinkedIn</a> •
   <a href="https://ysskrishna.space">Author's site</a> •
-  <a href="https://workspace.google.com/marketplace/app/table_converter/489677791287">Add to Google Sheets</a> •
+  <a href="https://workspace.google.com/marketplace/app/table_converter_markdown_csv_html_json/489677791287">Add to Google Sheets</a> •
   <a href="https://ysskrishna.github.io/google-sheets-table-converter/">Documentation</a> •
-  <a href="https://www.ysskrishna.space/products/58-google-sheets-table-converter">Product page</a> •
+  <a href="https://www.ysskrishna.space/products/google-sheets-table-converter">Product page</a> •
   <a href="https://www.ysskrishna.space/products?category=google-workspace-add-ons">More Google Workspace add-ons</a> •
   <a href="https://www.ysskrishna.space/blog/tag/google-sheets-table-converter">Table Converter blog</a> •
   <a href="https://github.com/ysskrishna/google-sheets-table-converter/issues">Report Issues</a>
